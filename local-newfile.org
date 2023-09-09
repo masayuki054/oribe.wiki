@@ -1,0 +1,2 @@
+* local new file
+localにemacsで直接作ったふぁいる
